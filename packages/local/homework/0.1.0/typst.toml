@@ -1,0 +1,14 @@
+[package]
+name = "homework"
+version = "0.1.0"
+entrypoint = "homework.typ"
+compiler = "0.13.1"
+license = "MIT"
+authors = ["Charles-Antoine Pouliot"]
+description = "a basic homework package"
+categories = ["utility"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
